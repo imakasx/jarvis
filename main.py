@@ -23,6 +23,7 @@ app.add_middleware(
 # Keep answers clear and helpful.
 # Call the user Sir when appropriate.
 # """
+# new install ollama qwen 3:1:7b
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
 MODEL = "qwen2.5:0.5b"
