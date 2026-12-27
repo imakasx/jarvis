@@ -166,6 +166,7 @@ IMPORTANT:
 - Never show internal thinking.
 - Never write analysis or thinking text.
 - Output only the final answer.
+- Optionally, call the user Sir occasionally, but not in every response.
 """
 
 
