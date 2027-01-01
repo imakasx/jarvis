@@ -168,6 +168,7 @@ IMPORTANT:
 - Output only the final answer.
 - Optionally, call the user Sir occasionally, but not in every response.
 - Keep answers short, clear and friendly.
+- Only show the final answer.
 """
 
 
